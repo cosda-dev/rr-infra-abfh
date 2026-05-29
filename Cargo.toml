@@ -1,0 +1,16 @@
+[package]
+name = "rr-infra-abfh"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[features]
+default = []
+
+[dependencies]
+rr-infra-hbi = { path = "../hbi" }
+rr-infra-dna = { path = "../dna" }
+hace-fem-fan-fbi = { path = "../../../hace/fem/fan-fbi" }
